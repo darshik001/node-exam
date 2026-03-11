@@ -10,5 +10,6 @@ routes.post('/register',imageupload.single('profileImage'),Register)
 routes.post('/login',Login)
 
 routes.use('/user',verifytoken,require('./user.routes'))
+routes.use('/task', require('./task.routes'))
 
 module.exports = routes
